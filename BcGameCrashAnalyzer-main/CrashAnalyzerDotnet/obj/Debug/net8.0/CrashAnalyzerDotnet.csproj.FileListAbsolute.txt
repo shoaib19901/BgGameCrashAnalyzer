@@ -1,0 +1,14 @@
+C:\Users\user\Downloads\BcGameCrashAnalyzer-main\BcGameCrashAnalyzer-main\CrashAnalyzerDotnet\bin\Debug\net8.0\CrashAnalyzerDotnet.exe
+C:\Users\user\Downloads\BcGameCrashAnalyzer-main\BcGameCrashAnalyzer-main\CrashAnalyzerDotnet\bin\Debug\net8.0\CrashAnalyzerDotnet.deps.json
+C:\Users\user\Downloads\BcGameCrashAnalyzer-main\BcGameCrashAnalyzer-main\CrashAnalyzerDotnet\bin\Debug\net8.0\CrashAnalyzerDotnet.runtimeconfig.json
+C:\Users\user\Downloads\BcGameCrashAnalyzer-main\BcGameCrashAnalyzer-main\CrashAnalyzerDotnet\bin\Debug\net8.0\CrashAnalyzerDotnet.dll
+C:\Users\user\Downloads\BcGameCrashAnalyzer-main\BcGameCrashAnalyzer-main\CrashAnalyzerDotnet\bin\Debug\net8.0\CrashAnalyzerDotnet.pdb
+C:\Users\user\Downloads\BcGameCrashAnalyzer-main\BcGameCrashAnalyzer-main\CrashAnalyzerDotnet\obj\Debug\net8.0\CrashAnalyzerDotnet.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Downloads\BcGameCrashAnalyzer-main\BcGameCrashAnalyzer-main\CrashAnalyzerDotnet\obj\Debug\net8.0\CrashAnalyzerDotnet.AssemblyInfoInputs.cache
+C:\Users\user\Downloads\BcGameCrashAnalyzer-main\BcGameCrashAnalyzer-main\CrashAnalyzerDotnet\obj\Debug\net8.0\CrashAnalyzerDotnet.AssemblyInfo.cs
+C:\Users\user\Downloads\BcGameCrashAnalyzer-main\BcGameCrashAnalyzer-main\CrashAnalyzerDotnet\obj\Debug\net8.0\CrashAnalyzerDotnet.csproj.CoreCompileInputs.cache
+C:\Users\user\Downloads\BcGameCrashAnalyzer-main\BcGameCrashAnalyzer-main\CrashAnalyzerDotnet\obj\Debug\net8.0\CrashAnalyzerDotnet.dll
+C:\Users\user\Downloads\BcGameCrashAnalyzer-main\BcGameCrashAnalyzer-main\CrashAnalyzerDotnet\obj\Debug\net8.0\refint\CrashAnalyzerDotnet.dll
+C:\Users\user\Downloads\BcGameCrashAnalyzer-main\BcGameCrashAnalyzer-main\CrashAnalyzerDotnet\obj\Debug\net8.0\CrashAnalyzerDotnet.pdb
+C:\Users\user\Downloads\BcGameCrashAnalyzer-main\BcGameCrashAnalyzer-main\CrashAnalyzerDotnet\obj\Debug\net8.0\CrashAnalyzerDotnet.genruntimeconfig.cache
+C:\Users\user\Downloads\BcGameCrashAnalyzer-main\BcGameCrashAnalyzer-main\CrashAnalyzerDotnet\obj\Debug\net8.0\ref\CrashAnalyzerDotnet.dll

@@ -1,0 +1,118 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Threading;
+
+// ====== Models ======
+public class LogEntry
+{
+    public DateTime Timestamp { get; set; }
+    public double Value { get; set; }
+    public string Tag { get; set; } = "live";
+}
+
+// ====== Rolling Memory ======
+public class MemoryBuffer
+{
+    private readonly int _capacity;
+    private readonly Queue<LogEntry> _buffer = new();
+
+    public MemoryBuffer(int capacity)
+    {
+        _capacity = capacity;
+    }
+
+    public void Add(LogEntry entry)
+    {
+        _buffer.Enqueue(entry);
+        while (_buffer.Count > _capacity)
+            _buffer.Dequeue();
+    }
+
+    public IReadOnlyList<LogEntry> Snapshot() => _buffer.ToList();
+}
+
+// ====== Behavioral Pattern Detector ======
+public class PatternDetector
+{
+    private string? _lastTrend = null;
+
+    public IEnumerable<string> Analyze(IReadOnlyList<LogEntry> data)
+    {
+        var signals = new List<string>();
+        if (data.Count < 20) return signals;
+
+        var values = data.Select(d => d.Value).ToArray();
+        var first = values[0];
+        var last = values[^1];
+        var relChange = (last - first) / Math.Max(Math.Abs(first), 1e-6);
+
+        string trend = "flat";
+        if (relChange > 0.02) trend = "uptrend";
+        else if (relChange < -0.02) trend = "downtrend";
+
+        if (_lastTrend == null)
+        {
+            _lastTrend = trend;
+            signals.Add($"[Analyzer] Initial trend: {trend}");
+        }
+        else if (trend != _lastTrend)
+        {
+            signals.Add($"[Analyzer] Trend reversal: {_lastTrend} → {trend}");
+            _lastTrend = trend;
+        }
+        else
+        {
+            signals.Add($"[Analyzer] {trend} continuing");
+        }
+
+        return signals;
+    }
+}
+
+// ====== Bot Runner ======
+public class CrashAnalyzerBot
+{
+    private readonly MemoryBuffer _memory = new(1000);
+    private readonly PatternDetector _detector = new();
+
+    public void ProcessRound(double crashValue)
+    {
+        var entry = new LogEntry
+        {
+            Timestamp = DateTime.Now,
+            Value = crashValue,
+            Tag = "live"
+        };
+
+        _memory.Add(entry);
+        var signals = _detector.Analyze(_memory.Snapshot());
+
+        foreach (var signal in signals)
+        {
+            Console.WriteLine($"{DateTime.Now:HH:mm:ss} {signal}");
+        }
+    }
+}
+
+// ====== Program Entry ======
+public class Program
+{
+    public static void Main()
+    {
+        var bot = new CrashAnalyzerBot();
+        var rng = new Random();
+
+        Console.WriteLine("Bot started. Press Ctrl+C to stop.");
+
+        while (true)
+        {
+            // Simulated crash round value (replace later if needed)
+            double crashValue = 1.0 + rng.NextDouble() * 5.0;
+
+            bot.ProcessRound(crashValue);
+
+            Thread.Sleep(500); // slow down for readability
+        }
+    }
+}
