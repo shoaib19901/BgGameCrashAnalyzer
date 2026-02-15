@@ -1,10 +1,14 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\user\\Downloads\\BcGameCrashAnalyzer-main\\BcGameCrashAnalyzer-main\\CrashAnalyzerDotnet\\",
+  "WorkspaceRootPath": "C:\\Users\\user\\hello-world-5\\BcGameCrashAnalyzer-main\\CrashAnalyzerDotnet\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{FAE1714C-D8D2-71C8-E9A5-70A47FF09F6A}|CrashAnalyzerDotnet.csproj|c:\\users\\user\\downloads\\bcgamecrashanalyzer-main\\bcgamecrashanalyzer-main\\crashanalyzerdotnet\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{FAE1714C-D8D2-71C8-E9A5-70A47FF09F6A}|CrashAnalyzerDotnet.csproj|c:\\users\\user\\hello-world-5\\bcgamecrashanalyzer-main\\crashanalyzerdotnet\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{FAE1714C-D8D2-71C8-E9A5-70A47FF09F6A}|CrashAnalyzerDotnet.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FAE1714C-D8D2-71C8-E9A5-70A47FF09F6A}|CrashAnalyzerDotnet.csproj|c:\\users\\user\\hello-world-5\\bcgamecrashanalyzer-main\\crashanalyzerdotnet\\newbot.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{FAE1714C-D8D2-71C8-E9A5-70A47FF09F6A}|CrashAnalyzerDotnet.csproj|solutionrelative:newbot.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
     }
   ],
   "DocumentGroupContainers": [
@@ -14,17 +18,42 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 4,
           "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "newbot.txt",
+              "DocumentMoniker": "C:\\Users\\user\\hello-world-5\\BcGameCrashAnalyzer-main\\CrashAnalyzerDotnet\\newbot.txt",
+              "RelativeDocumentMoniker": "newbot.txt",
+              "ToolTip": "C:\\Users\\user\\hello-world-5\\BcGameCrashAnalyzer-main\\CrashAnalyzerDotnet\\newbot.txt",
+              "RelativeToolTip": "newbot.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-02-13T00:22:45.375Z",
+              "EditorCaption": ""
+            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Downloads\\BcGameCrashAnalyzer-main\\BcGameCrashAnalyzer-main\\CrashAnalyzerDotnet\\Program.cs",
+              "DocumentMoniker": "C:\\Users\\user\\hello-world-5\\BcGameCrashAnalyzer-main\\CrashAnalyzerDotnet\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
-              "ToolTip": "C:\\Users\\user\\Downloads\\BcGameCrashAnalyzer-main\\BcGameCrashAnalyzer-main\\CrashAnalyzerDotnet\\Program.cs",
+              "ToolTip": "C:\\Users\\user\\hello-world-5\\BcGameCrashAnalyzer-main\\CrashAnalyzerDotnet\\Program.cs",
               "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAI4AAAAAAAAAAAD4v8YAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAI4AAAAAAAAAAAD4v6AAAAAhAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-01-15T08:13:01.633Z",
               "EditorCaption": ""
